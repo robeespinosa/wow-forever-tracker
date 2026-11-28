@@ -215,6 +215,7 @@ nav button{font-size:.6rem}nav svg{width:23px;height:23px}
 
 <section id="s5" hidden>
 <div id="tl"></div>
+<div id="leg"></div>
 </section>
 <section id="s6" hidden>
 <div class="mapw" id="mw"><svg id="msvg" viewBox="0 0 2180 1080" role="img" aria-label="Mapa de Kalimdor y Reinos del Este"></svg><div class="mctl"><button id="mzi" aria-label="Acercar">+</button><button id="mzo" aria-label="Alejar">−</button><button id="mzr" aria-label="Ver todo">⟲</button></div></div>
@@ -731,6 +732,15 @@ hunter:[[1,6,"Niveles 1-6: lo básico",["Equipa un arco, una ballesta o un arma 
 [20,30,"Niveles 20-30",["Nivel 22: Picadura de escorpión. Nivel 26: Fuego rápido","Nivel 28: Trampa de escarcha. Nivel 30: Fingir muerte y Aspecto de la bestia","Mejores armas a distancia y más munición","Establo para tener más mascotas, si te interesa","Empieza a guardar para la montura"]],
 [30,40,"Niveles 30-40",["Nivel 32: Bengala. Nivel 34: Trampa explosiva. Nivel 36: Picadura de víbora","Ahorra para la montura y la equitación del 40","Munición de mejor calidad","Mejoras de armadura de cuero o malla según tu nivel"]],
 [40,60,"Niveles 40-60",["Nivel 40: montura, equitación, Aspecto de la manada, Volley y Bestial Wrath","Nivel 46: Aspecto de lo salvaje","Munición y armas a distancia mejores; reparaciones","Entrenamiento de mascota y establo"]]]};
+(function(){var R=[["Ahora · 1 punto","Thrill of Adventure (árbol Aventura)","Al matar un enemigo que dé experiencia o honor, recuperas un poco de vida y maná durante 10 s. Cada rango suma un 1%."],
+["Mientras subes hasta el 60","Sigue en Aventura","Thrill of Adventure hasta 5/5. Talented adelanta los talentos hasta 5 niveles, pero pide Well Rested a tope (10 puntos en total) y no sirve al llegar al 60."],
+["Nivel 60 · campos de batalla","Reasigna a For Great Honor y Diplomat","For Great Honor da hasta un 10% más de honor y Diplomat hasta un 10% más de reputación. Thrill of Adventure no funciona dentro de campos de batalla."],
+["Nivel 60 · PvP en mundo abierto","Thrill of Adventure, High Alert y Field Medicine","High Alert mejora la detección de sigilosos fuera de campos de batalla, y Field Medicine ayuda a curarte."],
+["Ojo con los requisitos","Diplomat pide 5 puntos antes en el árbol de Ingenio","Según Method, suelen ir a Gourmand y The Quick and the Dead, aunque ninguno es gran cosa."]];
+var h='<h3>Legado: tus puntos para PvP</h3><div class="note"><b>Cómo se ganan:</b> los puntos son de toda la cuenta y llegan con los niveles 25, 45 y 60 de cada clase, y con retos de profesiones, PvP, aventura y mazmorras. Puedes gastar <b>16 por personaje</b>. Reiniciarlos cuesta 10 de oro en la beta, en el entrenador de clase de una ciudad grande (precio final sin confirmar).</div><ol class="tl">';
+R.forEach(function(r){h+='<li><span class="lv2" style="min-width:96px">'+r[0]+'</span><span><b>'+r[1]+'</b><br><small>'+r[2]+'</small></span></li>'});
+h+='</ol><p class="en">Fuente: guía de Method sobre el Legado en WoW Forever (octubre de 2026). Los nombres salen en inglés; pasa el ratón en el árbol para ver el tuyo. El sistema puede cambiar con las actualizaciones.</p>';
+$("leg").innerHTML=h})();
 chv(ST3.cur);
 
 var ML="es";try{ML=localStorage.getItem("trio_ml")||"es"}catch(e){}
